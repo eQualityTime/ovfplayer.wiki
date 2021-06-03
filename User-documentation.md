@@ -7,7 +7,7 @@ You can access OVF with the default CommuniKate 20 board here: [https://equality
 
 
 ## How do I change the settings?
-To change the settings of any OVF board you are on, replace the `/main` at the end of the URL with `/config`
+To change the settings of any OVF board you are on, replace the `/main` at the end of the URL with `/config`.
 So your settings for the default board are here: [https://equalitytime.github.io/ovfplayer/#/config](https://equalitytime.github.io/ovfplayer/#/config)
 Saving the settings will reload the main board page.
 
