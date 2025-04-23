@@ -25,4 +25,4 @@
 7. Request a review from either [@blaise17](https://github.com/blaise17) or [@psi77](https://github.com/psi77) or both.
 8. **Merge** the PR into develop once it has been approved and has passed the checks. We use merge here so that develop knows it's up to date with master and has the same commit.
 9. Check the [live deployment](https://equalitytime.github.io/ovfplayer) works as expected.
-10. Rejoice. YOu've made the world a better place.
+10. Rejoice. You've made the world a better place.
